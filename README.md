@@ -1,4 +1,5 @@
 
+
 # Student-Lecturer Communication Portal
 
 A comprehensive web application for efficient communication between students and lecturers, featuring assignment submission, forum discussions, and private messaging.
@@ -205,3 +206,7 @@ For technical support or questions about the application:
 ## License
 
 This project is developed for educational purposes. Feel free to modify and extend according to your needs.
+=======
+# LearnConnect
+School website for assignment,payment,result and chat tracking
+
